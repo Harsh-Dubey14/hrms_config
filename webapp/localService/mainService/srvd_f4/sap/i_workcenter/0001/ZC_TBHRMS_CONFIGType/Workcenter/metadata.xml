@@ -1,0 +1,1170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AGGREGATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Aggregation.V1" Alias="SAP__aggregation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="SAP__analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_AUTHORIZATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Authorization.V1" Alias="SAP__authorization"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CAPABILITIES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Capabilities.V1" Alias="SAP__capabilities"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CODELIST',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.CodeList.v1" Alias="SAP__CodeList"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="SAP__common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="SAP__communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_CORE',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Core.V1" Alias="SAP__core"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HIERARCHY',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Hierarchy.v1" Alias="SAP__hierarchy"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="SAP__HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_MEASURES',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Measures.V1" Alias="SAP__measures"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ODM',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.ODM.v1" Alias="SAP__ODM"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PDF',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PDF.v1" Alias="SAP__PDF"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="SAP__personalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SESSION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Session.v1" Alias="SAP__session"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_SUPPORT',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Support.v1" Alias="SAP__support"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="SAP__UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="/sap/opu/odata/IWFND/CATALOGSERVICE;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='LOCAL')/$value">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="SAP__validation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../../../srvd/sap/zui_hrms_config_o4/0001/$metadata">
+        <edmx:Include Namespace="com.sap.gateway.srvd.zui_hrms_config_o4.v0001" Alias="SAP__ParentService"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema Namespace="com.sap.gateway.srvd_f4.i_workcenter.v0001" Alias="SAP__self">
+            <Annotation Term="SAP__core.SchemaVersion" String="1.0.0"/>
+            <EntityType Name="I_WorkCenterType">
+                <Key>
+                    <PropertyRef Name="WorkCenterInternalID"/>
+                    <PropertyRef Name="WorkCenterTypeCode"/>
+                </Key>
+                <Property Name="WorkCenterInternalID" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="WorkCenterInternalID_Text" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="WorkCenterTypeCode" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="WorkCenter" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="WorkCenterIsToBeDeleted" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="WorkCenterIsLocked" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="WorkCenterIsMntndForCosting" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="WorkCenterIsMntndForScheduling" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="NumberOfConfirmationSlips" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="AdvancedPlanningIsSupported" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="ShiftNoteType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="ShiftReportType" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="WorkCenterLastChangedBy" Type="Edm.String" Nullable="false" MaxLength="12"/>
+                <Property Name="WorkCenterLastChangeDateTime" Type="Edm.DateTimeOffset" Precision="7"/>
+                <Property Name="WorkCenterCategoryCode" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="WorkCenterLocation" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="WorkCenterLocationGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="WorkCenterUsage" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterResponsible" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="SupplyArea" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="CapacityInternalID" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="MachineType" Type="Edm.String" Nullable="false" MaxLength="10"/>
+                <Property Name="OperationControlProfile" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="MatlCompIsMarkedForBackflush" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="WorkCenterSetupType" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="FreeDefinedTableFieldSemantic" Type="Edm.String" Nullable="false" MaxLength="7"/>
+                <Property Name="ObjectInternalID" Type="Edm.String" Nullable="false" MaxLength="22"/>
+                <Property Name="StandardTextInternalID" Type="Edm.String" Nullable="false" MaxLength="7"/>
+                <Property Name="EmployeeWageType" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="EmployeeWageGroup" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="EmployeeSuitability" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="NumberOfTimeTickets" Type="Edm.Decimal" Nullable="false" Precision="3"/>
+                <Property Name="PlanVersion" Type="Edm.String" Nullable="false" MaxLength="2"/>
+                <Property Name="WrkCtrHumRsceObjID" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="ValidityStartDate" Type="Edm.Date"/>
+                <Property Name="ValidityEndDate" Type="Edm.Date"/>
+                <Property Name="StandardTextIDIsReferenced" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="EmployeeWageTypeIsReferenced" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="NmbrOfTimeTicketsIsReferenced" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="EmployeeWageGroupIsReferenced" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="EmplSuitabilityIsReferenced" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="WorkCenterSetpTypeIsReferenced" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="OpControlProfileIsReferenced" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="NumberOfConfSlipsIsReferenced" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="WorkCenterStdQueueDurnUnit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterStandardQueueDurn" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="WorkCenterMinimumQueueDurnUnit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterMinimumQueueDuration" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="WorkCenterStandardWorkQtyUnit1" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterStandardWorkQtyUnit2" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterStandardWorkQtyUnit3" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterStandardWorkQtyUnit4" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterStandardWorkQtyUnit5" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterStandardWorkQtyUnit6" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="StandardWorkQuantityUnit" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="StandardWorkFormulaParamGroup" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="LaborTrackingIsRequired" Type="Edm.Boolean" Nullable="false"/>
+                <Property Name="WorkCenterFormulaParam1" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WorkCenterFormulaParam2" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WorkCenterFormulaParam3" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WorkCenterFormulaParam4" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WorkCenterFormulaParam5" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WorkCenterFormulaParam6" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WorkCenterFmlaParamValue1" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="WorkCenterFmlaParamValue2" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="WorkCenterFmlaParamValue3" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="WorkCenterFmlaParamValue4" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="WorkCenterFmlaParamValue5" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="WorkCenterFmlaParamValue6" Type="Edm.Decimal" Nullable="false" Precision="9" Scale="3"/>
+                <Property Name="WorkCenterFmlaParamUnit1" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterFmlaParamUnit2" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterFmlaParamUnit3" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterFmlaParamUnit4" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterFmlaParamUnit5" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WorkCenterFmlaParamUnit6" Type="Edm.String" Nullable="false" MaxLength="3"/>
+                <Property Name="WrkCtrStdValMaintRule1" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="WrkCtrStdValMaintRule2" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="WrkCtrStdValMaintRule3" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="WrkCtrStdValMaintRule4" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="WrkCtrStdValMaintRule5" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="WrkCtrStdValMaintRule6" Type="Edm.String" Nullable="false" MaxLength="1"/>
+                <Property Name="WrkCtrSetupSchedgFmla" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WrkCtrProcgSchedgFmla" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WrkCtrTeardownSchedgFmla" Type="Edm.String" Nullable="false" MaxLength="6"/>
+                <Property Name="WrkCtrIntProcgSchedgFmla" Type="Edm.String" Nullable="false" MaxLength="6"/>
+            </EntityType>
+            <EntityType Name="I_WrkCtrBySemanticKeyStdVHType">
+                <Key>
+                    <PropertyRef Name="Plant"/>
+                    <PropertyRef Name="WorkCenter"/>
+                </Key>
+                <Property Name="Plant" Type="Edm.String" Nullable="false" MaxLength="4"/>
+                <Property Name="WorkCenter" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="WorkCenter_Text" Type="Edm.String" Nullable="false" MaxLength="40"/>
+                <Property Name="WorkCenterInternalID" Type="Edm.String" Nullable="false" MaxLength="8"/>
+            </EntityType>
+            <EntityType Name="I_CapacityStdVHType">
+                <Key>
+                    <PropertyRef Name="CapacityInternalID"/>
+                </Key>
+                <Property Name="CapacityInternalID" Type="Edm.String" Nullable="false" MaxLength="8"/>
+                <Property Name="CapacityInternalID_Text" Type="Edm.String" Nullable="false" MaxLength="40"/>
+            </EntityType>
+            <EntityContainer Name="Container">
+                <EntitySet Name="I_CapacityStdVH" EntityType="com.sap.gateway.srvd_f4.i_workcenter.v0001.I_CapacityStdVHType"/>
+                <EntitySet Name="I_WorkCenter" EntityType="com.sap.gateway.srvd_f4.i_workcenter.v0001.I_WorkCenterType"/>
+                <EntitySet Name="I_WrkCtrBySemanticKeyStdVH" EntityType="com.sap.gateway.srvd_f4.i_workcenter.v0001.I_WrkCtrBySemanticKeyStdVHType"/>
+            </EntityContainer>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterInternalID">
+                <Annotation Term="SAP__common.Text" Path="WorkCenterInternalID_Text"/>
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="Object ID"/>
+                <Annotation Term="SAP__common.Heading" String="ID"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Object ID of the resource"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=CR_OBJID"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterInternalID_Text">
+                <Annotation Term="SAP__core.Computed"/>
+                <Annotation Term="SAP__common.Label" String="Work Center Text"/>
+                <Annotation Term="SAP__common.Heading" String="Text"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterTypeCode">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Object Type"/>
+                <Annotation Term="SAP__common.Heading" String="Typ"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Object types of the CIM resource"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=CR_OBJTY"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenter">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.ValueListMapping">
+                    <Record>
+                        <PropertyValue Property="Label" String="Work Center By Semantic Key"/>
+                        <PropertyValue Property="CollectionPath" String="I_WrkCtrBySemanticKeyStdVH"/>
+                        <PropertyValue Property="Parameters">
+                            <Collection>
+                                <Record Type="SAP__common.ValueListParameterInOut">
+                                    <PropertyValue Property="LocalDataProperty" PropertyPath="WorkCenter"/>
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenter"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="Plant"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenter_Text"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterInternalID"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__common.Label" String="Work Center"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/NumberOfConfirmationSlips">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="No. of Conf. Slips"/>
+                <Annotation Term="SAP__common.Heading" String="No. Conf."/>
+                <Annotation Term="SAP__common.QuickInfo" String="Number of Confirmation Slips"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=CR_RS_ANZ"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/ShiftNoteType">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Shift Note Type"/>
+                <Annotation Term="SAP__common.Heading" String="Notif. Type of Shift Note"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=COCF_SN_SNTYPE"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterLastChangedBy">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="User Name"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType">
+                <Annotation Term="SAP__common.ChangedBy" Path="WorkCenterLastChangedBy"/>
+                <Annotation Term="SAP__common.ChangedAt" Path="WorkCenterLastChangeDateTime"/>
+                <Annotation Term="SAP__common.Label" String="Work Center"/>
+                <Annotation Term="SAP__common.SAPObjectNodeType">
+                    <Record>
+                        <PropertyValue Property="Name" String="WorkCenter"/>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterCategoryCode">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Work Center Category"/>
+                <Annotation Term="SAP__common.Heading" String="Cat."/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=AP_VERWE"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterLocation">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Location"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work center location"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=AP_STAND"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterLocationGroup">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Location Group"/>
+                <Annotation Term="SAP__common.Heading" String="Loc. group"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=ORTSGRUPPE"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterUsage">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Work Center Usage"/>
+                <Annotation Term="SAP__common.Heading" String="WkC Usage"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Usage in Bill of Operations"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterResponsible">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Person Responsible"/>
+                <Annotation Term="SAP__common.Heading" String="Res"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Person Responsible for the Work Center"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=AP_VERAN"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/Plant">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Plant"/>
+                <Annotation Term="SAP__common.Heading" String="Plnt"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=WERKS_D"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/SupplyArea">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Prodn Supply Area"/>
+                <Annotation Term="SAP__common.Heading" String="PSA"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Production Supply Area"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=PRVBE"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/CapacityInternalID">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.ValueListMapping">
+                    <Record>
+                        <PropertyValue Property="Label" String="Capacity Header"/>
+                        <PropertyValue Property="CollectionPath" String="I_CapacityStdVH"/>
+                        <PropertyValue Property="Parameters">
+                            <Collection>
+                                <Record Type="SAP__common.ValueListParameterInOut">
+                                    <PropertyValue Property="LocalDataProperty" PropertyPath="CapacityInternalID"/>
+                                    <PropertyValue Property="ValueListProperty" String="CapacityInternalID"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="CapacityInternalID_Text"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__common.Label" String="Capacity ID"/>
+                <Annotation Term="SAP__common.Heading" String="ID"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/MachineType">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Machine Type"/>
+                <Annotation Term="SAP__common.Heading" String="Type"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=MATYP"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/OperationControlProfile">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Control Profile"/>
+                <Annotation Term="SAP__common.Heading" String="Ctrl Prfl."/>
+                <Annotation Term="SAP__common.QuickInfo" String="Operation Control Profile"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterSetupType">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Setup Type"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Setup Type"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/FreeDefinedTableFieldSemantic">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Freely Defined Field"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Free Defined Table Field Semantic ID"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/ObjectInternalID">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Object Number"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=J_OBJNR"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/StandardTextInternalID">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Operation Standard Text ID"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Operation Standard Text Internal ID"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/EmployeeWageType">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Employee Wage Type"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/EmployeeWageGroup">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Employee Wage Group"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/EmployeeSuitability">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Employee Suitability"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/PlanVersion">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Plan Version"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrHumRsceObjID">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="Human Resource Object ID"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterStdQueueDurnUnit">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Std Queue Time Unit"/>
+                <Annotation Term="SAP__common.Heading" String="StdQueueUn"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Unit for the Standard Queue Time"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterMinimumQueueDurnUnit">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Min. Queue Time Unit"/>
+                <Annotation Term="SAP__common.Heading" String="MinQueueUn"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Unit for the Minimum Queue Time"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterStandardWorkQtyUnit1">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Work Quantity Unit 1"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Standard Work Quantity Unit 1"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterStandardWorkQtyUnit2">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Work Quantity Unit 2"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Standard Work Quantity Unit 2"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterStandardWorkQtyUnit3">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Work Quantity Unit 3"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Standard Work Quantity Unit 3"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterStandardWorkQtyUnit4">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Work Quantity Unit 4"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Standard Work Quantity Unit 4"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterStandardWorkQtyUnit5">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Work Quantity Unit 5"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Standard Work Quantity Unit 5"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterStandardWorkQtyUnit6">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Work Quantity Unit 6"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Standard Work Quantity Unit 6"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/StandardWorkQuantityUnit">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Work Unit"/>
+                <Annotation Term="SAP__common.Heading" String="Unit"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Unit of Measure of Work"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=VGWRTAR"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/StandardWorkFormulaParamGroup">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Standard Value Key"/>
+                <Annotation Term="SAP__common.Heading" String="SVK"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=VORGSCHL"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFormulaParam1">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter 1"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter 1"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFormulaParam2">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter 2"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter 2"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFormulaParam3">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter 3"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter 3"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFormulaParam4">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter 4"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter 4"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFormulaParam5">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter 5"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter 5"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFormulaParam6">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter 6"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter 6"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamValue1">
+                <Annotation Term="SAP__measures.Unit" Path="WorkCenterFmlaParamUnit1"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Value 1"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Value 1"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamValue2">
+                <Annotation Term="SAP__measures.Unit" Path="WorkCenterFmlaParamUnit2"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Value 2"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Value 2"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamValue3">
+                <Annotation Term="SAP__measures.Unit" Path="WorkCenterFmlaParamUnit3"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Value 3"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Value 3"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamValue4">
+                <Annotation Term="SAP__measures.Unit" Path="WorkCenterFmlaParamUnit4"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Value 4"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Value 4"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamValue5">
+                <Annotation Term="SAP__measures.Unit" Path="WorkCenterFmlaParamUnit5"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Value 5"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Value 5"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamValue6">
+                <Annotation Term="SAP__measures.Unit" Path="WorkCenterFmlaParamUnit6"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Value 6"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Value 6"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamUnit1">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Unit 1"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Unit 1"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamUnit2">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Unit 2"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Unit 2"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamUnit3">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Unit 3"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Unit 3"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamUnit4">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Unit 4"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Unit 4"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamUnit5">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Unit 5"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Unit 5"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterFmlaParamUnit6">
+                <Annotation Term="SAP__common.IsUnit"/>
+                <Annotation Term="SAP__common.Label" String="Formula Parameter Unit 6"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Work Center Formula Parameter Unit 6"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrStdValMaintRule1">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Standard Value Maintenance Rule 1"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrStdValMaintRule2">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Standard Value Maintenance Rule 2"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrStdValMaintRule3">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Standard Value Maintenance Rule 3"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrStdValMaintRule4">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Standard Value Maintenance Rule 4"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrStdValMaintRule5">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Standard Value Maintenance Rule 5"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrStdValMaintRule6">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Standard Value Maintenance Rule 6"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrSetupSchedgFmla">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Duration of Setup"/>
+                <Annotation Term="SAP__common.Heading" String="Setup"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Formula for setup time"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=AP_FORM_T1"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrProcgSchedgFmla">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Processing Duration"/>
+                <Annotation Term="SAP__common.Heading" String="Processing"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Formula for the duration of processing time"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=AP_FORM_T2"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrTeardownSchedgFmla">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Duration of Teardown"/>
+                <Annotation Term="SAP__common.Heading" String="Teardown"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Formula for teardown time"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=AP_FORM_T3"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WrkCtrIntProcgSchedgFmla">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Internal Processing Duration"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Formula for the Internal Processing Duration"/>
+            </Annotations>
+            <Annotations Target="SAP__ParentService.ZC_TBHRMS_CONFIGType/Workcenter">
+                <Annotation Term="SAP__common.ValueListMapping">
+                    <Record>
+                        <PropertyValue Property="Label" String="Work Center"/>
+                        <PropertyValue Property="CollectionPath" String="I_WorkCenter"/>
+                        <PropertyValue Property="Parameters">
+                            <Collection>
+                                <Record Type="SAP__common.ValueListParameterInOut">
+                                    <PropertyValue Property="LocalDataProperty" PropertyPath="Workcenter"/>
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenter"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterIn">
+                                    <PropertyValue Property="LocalDataProperty" PropertyPath="Plant"/>
+                                    <PropertyValue Property="ValueListProperty" String="Plant"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterInternalID"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterInternalID_Text"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterTypeCode"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterIsToBeDeleted"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterIsLocked"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterIsMntndForCosting"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterIsMntndForScheduling"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="NumberOfConfirmationSlips"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="AdvancedPlanningIsSupported"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="ShiftNoteType"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="ShiftReportType"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterLastChangedBy"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterLastChangeDateTime"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterCategoryCode"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterLocation"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterLocationGroup"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterUsage"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterResponsible"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="SupplyArea"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="CapacityInternalID"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="MachineType"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="OperationControlProfile"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="MatlCompIsMarkedForBackflush"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterSetupType"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="FreeDefinedTableFieldSemantic"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="ObjectInternalID"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="StandardTextInternalID"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="EmployeeWageType"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="EmployeeWageGroup"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="EmployeeSuitability"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="NumberOfTimeTickets"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="PlanVersion"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrHumRsceObjID"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="ValidityStartDate"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="ValidityEndDate"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="StandardTextIDIsReferenced"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="EmployeeWageTypeIsReferenced"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="NmbrOfTimeTicketsIsReferenced"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="EmployeeWageGroupIsReferenced"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="EmplSuitabilityIsReferenced"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterSetpTypeIsReferenced"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="OpControlProfileIsReferenced"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="NumberOfConfSlipsIsReferenced"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterStdQueueDurnUnit"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterStandardQueueDurn"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterMinimumQueueDurnUnit"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterMinimumQueueDuration"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterStandardWorkQtyUnit1"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterStandardWorkQtyUnit2"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterStandardWorkQtyUnit3"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterStandardWorkQtyUnit4"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterStandardWorkQtyUnit5"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterStandardWorkQtyUnit6"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="StandardWorkQuantityUnit"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="StandardWorkFormulaParamGroup"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="LaborTrackingIsRequired"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFormulaParam1"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFormulaParam2"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFormulaParam3"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFormulaParam4"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFormulaParam5"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFormulaParam6"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamValue1"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamValue2"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamValue3"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamValue4"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamValue5"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamValue6"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamUnit1"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamUnit2"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamUnit3"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamUnit4"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamUnit5"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WorkCenterFmlaParamUnit6"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrStdValMaintRule1"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrStdValMaintRule2"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrStdValMaintRule3"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrStdValMaintRule4"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrStdValMaintRule5"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrStdValMaintRule6"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrSetupSchedgFmla"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrProcgSchedgFmla"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrTeardownSchedgFmla"/>
+                                </Record>
+                                <Record Type="SAP__common.ValueListParameterDisplayOnly">
+                                    <PropertyValue Property="ValueListProperty" String="WrkCtrIntProcgSchedgFmla"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/I_WorkCenter">
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.FilterRestrictions">
+                    <Record>
+                        <PropertyValue Property="FilterExpressionRestrictions">
+                            <Collection>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="WorkCenterFmlaParamValue1"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="WorkCenterFmlaParamValue2"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="WorkCenterFmlaParamValue3"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="WorkCenterFmlaParamValue4"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="WorkCenterFmlaParamValue5"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                                <Record>
+                                    <PropertyValue Property="Property" PropertyPath="WorkCenterFmlaParamValue6"/>
+                                    <PropertyValue Property="AllowedExpressions" String="MultiValue"/>
+                                </Record>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WrkCtrBySemanticKeyStdVHType/Plant">
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Plant"/>
+                <Annotation Term="SAP__common.Heading" String="Plnt"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=WERKS_D"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WrkCtrBySemanticKeyStdVHType/WorkCenter">
+                <Annotation Term="SAP__common.Text" Path="WorkCenter_Text"/>
+                <Annotation Term="SAP__common.IsUpperCase"/>
+                <Annotation Term="SAP__common.Label" String="Work Center"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WrkCtrBySemanticKeyStdVHType/WorkCenter_Text">
+                <Annotation Term="SAP__core.Computed"/>
+                <Annotation Term="SAP__common.Label" String="Work Center Text"/>
+                <Annotation Term="SAP__common.Heading" String="Text"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WrkCtrBySemanticKeyStdVHType/WorkCenterInternalID">
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="Object ID"/>
+                <Annotation Term="SAP__common.Heading" String="ID"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Object ID of the resource"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=CR_OBJID"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WrkCtrBySemanticKeyStdVHType">
+                <Annotation Term="SAP__common.Label" String="Work Center By Semantic Key"/>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/I_WrkCtrBySemanticKeyStdVH">
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="true"/>
+                        <PropertyValue Property="UnsupportedExpressions" EnumMember="SAP__capabilities.SearchExpressions/AND SAP__capabilities.SearchExpressions/NOT SAP__capabilities.SearchExpressions/group "/>
+                        <PropertyValue Property="SearchSyntax" String="https://url.sap/odata-search"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.I_CapacityStdVHType/CapacityInternalID">
+                <Annotation Term="SAP__common.Text" Path="CapacityInternalID_Text"/>
+                <Annotation Term="SAP__common.IsDigitSequence"/>
+                <Annotation Term="SAP__common.Label" String="Capacity ID"/>
+                <Annotation Term="SAP__common.Heading" String="ID"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_CapacityStdVHType/CapacityInternalID_Text">
+                <Annotation Term="SAP__core.Computed"/>
+                <Annotation Term="SAP__common.Label" String="Capacity Text"/>
+                <Annotation Term="SAP__common.Heading" String="Short Text"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Capacity Short Text"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=KAPTEXT"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_CapacityStdVHType">
+                <Annotation Term="SAP__common.Label" String="Capacity Header"/>
+            </Annotations>
+            <Annotations Target="SAP__self.Container/I_CapacityStdVH">
+                <Annotation Term="SAP__capabilities.SearchRestrictions">
+                    <Record>
+                        <PropertyValue Property="Searchable" Bool="true"/>
+                        <PropertyValue Property="UnsupportedExpressions" EnumMember="SAP__capabilities.SearchExpressions/AND SAP__capabilities.SearchExpressions/NOT SAP__capabilities.SearchExpressions/group "/>
+                        <PropertyValue Property="SearchSyntax" String="https://url.sap/odata-search"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.InsertRestrictions">
+                    <Record>
+                        <PropertyValue Property="Insertable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.DeleteRestrictions">
+                    <Record>
+                        <PropertyValue Property="Deletable" Bool="false"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.UpdateRestrictions">
+                    <Record>
+                        <PropertyValue Property="Updatable" Bool="false"/>
+                        <PropertyValue Property="QueryOptions">
+                            <Record>
+                                <PropertyValue Property="SelectSupported" Bool="true"/>
+                            </Record>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+            </Annotations>
+            <Annotations Target="SAP__self.Container">
+                <Annotation Term="SAP__common.ApplyMultiUnitBehaviorForSortingAndFiltering" Bool="true"/>
+                <Annotation Term="SAP__capabilities.FilterFunctions">
+                    <Collection>
+                        <String>eq</String>
+                        <String>ne</String>
+                        <String>gt</String>
+                        <String>ge</String>
+                        <String>lt</String>
+                        <String>le</String>
+                        <String>and</String>
+                        <String>or</String>
+                        <String>contains</String>
+                        <String>startswith</String>
+                        <String>endswith</String>
+                        <String>any</String>
+                        <String>all</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.SupportedFormats">
+                    <Collection>
+                        <String>application/json</String>
+                        <String>application/pdf</String>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="SAP__PDF.Features">
+                    <Record>
+                        <PropertyValue Property="DocumentDescriptionReference" String="../../../../default/iwbep/common/0001/$metadata"/>
+                        <PropertyValue Property="DocumentDescriptionCollection" String="MyDocumentDescriptions"/>
+                        <PropertyValue Property="ArchiveFormat" Bool="true"/>
+                        <PropertyValue Property="Border" Bool="true"/>
+                        <PropertyValue Property="CoverPage" Bool="true"/>
+                        <PropertyValue Property="FitToPage" Bool="true"/>
+                        <PropertyValue Property="FontName" Bool="true"/>
+                        <PropertyValue Property="FontSize" Bool="true"/>
+                        <PropertyValue Property="HeaderFooter" Bool="true"/>
+                        <PropertyValue Property="IANATimezoneFormat" Bool="true"/>
+                        <PropertyValue Property="Margin" Bool="true"/>
+                        <PropertyValue Property="Padding" Bool="true"/>
+                        <PropertyValue Property="ResultSizeDefault" Int="100"/>
+                        <PropertyValue Property="ResultSizeMaximum" Int="5000"/>
+                        <PropertyValue Property="Signature" Bool="true"/>
+                        <PropertyValue Property="TextDirectionLayout" Bool="true"/>
+                        <PropertyValue Property="Treeview" Bool="true"/>
+                        <PropertyValue Property="UploadToFileShare" Bool="true"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.BatchSupport">
+                    <Record>
+                        <PropertyValue Property="SupportedFormats">
+                            <Collection>
+                                <String>application/json</String>
+                                <String>multipart/mixed</String>
+                            </Collection>
+                        </PropertyValue>
+                    </Record>
+                </Annotation>
+                <Annotation Term="SAP__capabilities.KeyAsSegmentSupported"/>
+                <Annotation Term="SAP__capabilities.AsynchronousRequestsSupported"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterIsToBeDeleted">
+                <Annotation Term="SAP__common.Label" String="Deletion Flag"/>
+                <Annotation Term="SAP__common.Heading" String="DL"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Deletion flag for work center"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=AP_LOEVORM"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterIsLocked">
+                <Annotation Term="SAP__common.Label" String="Locked"/>
+                <Annotation Term="SAP__common.Heading" String="Lock"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Work center is locked"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=AP_XSPRR"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterIsMntndForCosting">
+                <Annotation Term="SAP__common.Label" String="Costing"/>
+                <Annotation Term="SAP__common.Heading" String="Cost"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Work center is maintained for costing"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterIsMntndForScheduling">
+                <Annotation Term="SAP__common.Label" String="Scheduling"/>
+                <Annotation Term="SAP__common.Heading" String="Sch."/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Work center is maintained for scheduling"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/AdvancedPlanningIsSupported">
+                <Annotation Term="SAP__common.Label" String="Advanced Planning"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator for Advanced Planning"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=PPSKZ"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/ShiftReportType">
+                <Annotation Term="SAP__common.Label" String="Shift Report Type"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=COCF_SR_SRTYPE"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterLastChangeDateTime">
+                <Annotation Term="SAP__common.Label" String="Date and Time of Last Change"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/MatlCompIsMarkedForBackflush">
+                <Annotation Term="SAP__common.Label" String="Backflush"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Backflushing"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=RGEKZAP"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/NumberOfTimeTickets">
+                <Annotation Term="SAP__common.Label" String="No. of Time Tickets"/>
+                <Annotation Term="SAP__common.Heading" String="TmeTck"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Number of Time Tickets"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=LOHNANZ"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/ValidityStartDate">
+                <Annotation Term="SAP__common.Label" String="Valid-From Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/ValidityEndDate">
+                <Annotation Term="SAP__common.Label" String="Valid-To Date"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/StandardTextIDIsReferenced">
+                <Annotation Term="SAP__common.Label" String="Std Text Referenced"/>
+                <Annotation Term="SAP__common.Heading" String="RefStd Text"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Standard Text ID is Referenced"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=KTSCH_REF"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/EmployeeWageTypeIsReferenced">
+                <Annotation Term="SAP__common.Label" String="Wage Type Referenced"/>
+                <Annotation Term="SAP__common.Heading" String="RefWType"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Wage Type is Referenced"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=LOART_REF"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/NmbrOfTimeTicketsIsReferenced">
+                <Annotation Term="SAP__common.Label" String="No. Time Ticktes Ref"/>
+                <Annotation Term="SAP__common.Heading" String="RefTTicketNo"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Number of Time Tickets is Referenced"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=LOANZ_REF"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/EmployeeWageGroupIsReferenced">
+                <Annotation Term="SAP__common.Label" String="Wage Group Referencd"/>
+                <Annotation Term="SAP__common.Heading" String="RefWGroup"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Wage Group is Referenced"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=LOGRP_REF"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/EmplSuitabilityIsReferenced">
+                <Annotation Term="SAP__common.Label" String="Suitability Ref."/>
+                <Annotation Term="SAP__common.Heading" String="RefSuitab."/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Suitability is Referenced"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=QUALF_REF"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterSetpTypeIsReferenced">
+                <Annotation Term="SAP__common.Label" String="Setup Type Ref."/>
+                <Annotation Term="SAP__common.Heading" String="RefSetpTypKey"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Setup Type Key is Referenced"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=RASCH_REF"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/OpControlProfileIsReferenced">
+                <Annotation Term="SAP__common.Label" String="Control Profile Ref."/>
+                <Annotation Term="SAP__common.Heading" String="RefCtrlKey"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Control Profile is Referenced"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=STEUS_REF"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/NumberOfConfSlipsIsReferenced">
+                <Annotation Term="SAP__common.Label" String="No. Conf. Slips Ref."/>
+                <Annotation Term="SAP__common.Heading" String="RefCSlips number"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicator: Number of Confirmation Slips is Referenced"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=RSANZ_REF"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterStandardQueueDurn">
+                <Annotation Term="SAP__common.Label" String="Standard Queue Time"/>
+                <Annotation Term="SAP__common.Heading" String="Std Queue Time"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=DZWNOR"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/WorkCenterMinimumQueueDuration">
+                <Annotation Term="SAP__common.Label" String="Minimum Queue Time"/>
+                <Annotation Term="SAP__common.Heading" String="Min Queue Time"/>
+                <Annotation Term="SAP__common.DocumentationRef" String="urn:sap-com:documentation:key?=type=DE&amp;id=DZWMIN"/>
+            </Annotations>
+            <Annotations Target="SAP__self.I_WorkCenterType/LaborTrackingIsRequired">
+                <Annotation Term="SAP__common.Label" String="Labor Tracking"/>
+                <Annotation Term="SAP__common.QuickInfo" String="Indicates Whether Labor Tracking is Required for Execution"/>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>
