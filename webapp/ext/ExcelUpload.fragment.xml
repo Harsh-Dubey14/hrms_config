@@ -1,0 +1,32 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:unified="sap.ui.unified">
+    <Dialog title="{i18n>excelUpload}" contentWidth="38rem" afterClose=".onAfterClose">
+        <VBox class="sapUiSmallMargin" renderType="Bare">
+            <unified:FileUploader
+                buttonOnly="true"
+                buttonText="{i18n>excelChooseFile}"
+                sameFilenameAllowed="true"
+                enabled="{= !${upload>/locked} }"
+                visible="{= !${upload>/importFinished} }"
+                change=".onFileChange"/>
+            <Text text="{upload>/summary}" class="sapUiSmallMarginTop" renderWhitespace="true"/>
+            <List
+                headerText="{i18n>excelRowsWithErrors}"
+                items="{upload>/errors}"
+                visible="{= ${upload>/errors}.length > 0 }">
+                <CustomListItem>
+                    <VBox class="sapUiTinyMargin">
+                        <ObjectStatus text="{= ${i18n>excelRow} + ' ' + ${upload>row} }" state="Error"/>
+                        <Text text="{upload>message}" renderWhitespace="true"/>
+                    </VBox>
+                </CustomListItem>
+            </List>
+        </VBox>
+        <beginButton>
+            <Button text="{i18n>excelImport}" type="Emphasized"
+                visible="{= !${upload>/importFinished} }" enabled="{upload>/canImport}" press=".onImport"/>
+        </beginButton>
+        <endButton>
+            <Button text="{i18n>excelClose}" enabled="{= !${upload>/locked} }" press=".onClose"/>
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

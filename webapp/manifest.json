@@ -72,6 +72,7 @@
       "libs": {
         "sap.m": {},
         "sap.ui.core": {},
+        "sap.ui.unified": {},
         "sap.fe.templates": {}
       }
     },
@@ -136,7 +137,17 @@
               "controlConfiguration": {
                 "@com.sap.vocabularies.UI.v1.LineItem": {
                   "tableSettings": {
-                    "type": "ResponsiveTable"
+                    "type": "GridTable"
+                  },
+                  "actions": {
+                    "DownloadExcelTemplate": {
+                      "text": "{i18n>excelDownloadTemplate}",
+                      "press": "hrmsconfig.ext.ExcelActions.downloadTemplate"
+                    },
+                    "UploadExcel": {
+                      "text": "{i18n>excelUpload}",
+                      "press": "hrmsconfig.ext.ExcelActions.openUpload"
+                    }
                   }
                 }
               }
